@@ -12,7 +12,7 @@
   ],
   "main": "src/index.ts",
   "dependencies": {
-    "ckeditor5": "39.0.2",
+    "ckeditor5": "47.6.0",
     "@ckeditor/ckeditor5-ui": "39.0.2"
   },
   "devDependencies": {
